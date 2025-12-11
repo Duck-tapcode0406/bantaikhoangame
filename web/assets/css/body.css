@@ -1,0 +1,657 @@
+/* ================================================= */
+/* BODY / MAIN CONTENT STYLES */
+/* ================================================= */
+
+/* VIP Accounts Section */
+.vip-accounts-section {
+  margin-bottom: 50px;
+}
+
+.vip-accounts-header-banner {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  padding: 20px 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.vip-accounts-title-banner {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: "Orbitron", sans-serif;
+}
+
+.vip-accounts-subtitle-banner {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  margin: 0;
+}
+
+.vip-accounts-carousel {
+  padding: 20px 0;
+  margin-bottom: 30px;
+  overflow: visible;
+}
+
+.vip-accounts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px 20px;
+  box-sizing: border-box;
+}
+
+.vip-account-card-new {
+  background: #ffffff;
+  border: 2px solid #e5e5e5;
+  border-radius: 16px;
+  padding: 20px;
+  width: 100%;
+  max-width: 100%;
+  min-height: 750px;
+  position: relative;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.vip-account-card-new:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.vip-discount-badge-new {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #ef4444;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  z-index: 1;
+  box-shadow: 0 2px 10px rgba(239, 68, 68, 0.5);
+}
+
+/* Account Image for VIP */
+.vip-account-image-wrapper {
+  width: 100%;
+  height: 300px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f9f9f9;
+  position: relative;
+}
+
+.vip-account-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.vip-account-card-new:hover .vip-account-image {
+  transform: scale(1.05);
+}
+
+/* Stats Box (Yellow) */
+.vip-stats-box {
+  background: #fbbf24;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vip-stat-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #1a1a2e;
+}
+
+.vip-stat-label-new {
+  font-weight: 500;
+}
+
+.vip-stat-value-new {
+  font-weight: bold;
+}
+
+.vip-stat-quan-huy {
+  background: #ef4444;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+.vip-stat-quan-huy .vip-stat-label-new,
+.vip-stat-quan-huy .vip-stat-value-new {
+  color: white;
+}
+
+.vip-account-details {
+  margin-bottom: 15px;
+}
+
+.vip-account-name {
+  color: #8b5cf6;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-family: "Orbitron", sans-serif;
+}
+
+.vip-account-rank {
+  color: #a0a0b0;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.vip-account-info {
+  color: #a0a0b0;
+  font-size: 13px;
+  margin: 0;
+}
+
+.vip-account-pricing {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.vip-original-price {
+  color: #a0a0b0;
+  font-size: 16px;
+  text-decoration: line-through;
+}
+
+.vip-discount-price {
+  color: #3b82f6;
+  font-size: 24px;
+  font-weight: bold;
+  font-family: "Orbitron", sans-serif;
+}
+
+.btn-vip-details {
+  width: 100%;
+  padding: 12px;
+  background: #1a1a2e;
+  border: 2px solid #8b5cf6;
+  border-radius: 12px;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-vip-details:hover {
+  background: #8b5cf6;
+  transform: scale(1.02);
+}
+
+.vip-empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #a0a0b0;
+}
+
+.vip-empty-state i {
+  font-size: 48px;
+  margin-bottom: 15px;
+  opacity: 0.5;
+}
+
+.vip-accounts-footer {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.btn-view-all-vip {
+  display: inline-block;
+  padding: 15px 40px;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+}
+
+.btn-view-all-vip:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(139, 92, 246, 0.6);
+  color: white;
+}
+
+/* Floating Contact Button */
+.floating-contact-btn {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #0068ff, #0047ab);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 104, 255, 0.4);
+  transition: all 0.3s ease;
+  z-index: 1000;
+  text-decoration: none;
+}
+
+.floating-contact-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 30px rgba(0, 104, 255, 0.6);
+}
+
+.floating-contact-btn i {
+  font-size: 24px;
+  margin-bottom: 2px;
+}
+
+.floating-contact-btn span {
+  font-size: 10px;
+  font-weight: bold;
+}
+
+/* Accounts Grid */
+.accounts-grid-new {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  margin-bottom: 30px;
+  animation: fadeInUp 0.6s ease;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.account-card-new {
+  background: #16213e;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid rgba(139, 92, 246, 0.5);
+  transition: all 0.3s ease;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  width: 100%;
+  max-width: 100%;
+  min-height: 650px;
+  display: flex;
+  flex-direction: column;
+}
+
+.account-card-new:hover {
+  transform: translateY(-5px);
+  border-color: #8b5cf6;
+  box-shadow: 0 8px 30px rgba(139, 92, 246, 0.4);
+}
+
+.account-card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  display: block;
+}
+
+.account-card-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.account-card-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #8b5cf6;
+  font-family: "Orbitron", sans-serif;
+}
+
+.account-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.account-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.account-label {
+  color: #a0a0b0;
+}
+
+.account-value {
+  color: #3b82f6;
+  font-weight: bold;
+}
+
+.account-card-price {
+  font-size: 28px;
+  font-weight: bold;
+  color: #3b82f6;
+  margin: 15px 0;
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+  font-family: "Orbitron", sans-serif;
+}
+
+.btn-view-details {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+  text-decoration: none;
+  display: block;
+  text-align: center;
+  margin-top: auto;
+}
+
+.btn-view-details:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 20px rgba(139, 92, 246, 0.6);
+  color: white;
+}
+
+.empty-accounts-state {
+  text-align: center;
+  padding: 50px;
+  background: #16213e;
+  border-radius: 16px;
+  border: 2px solid rgba(139, 92, 246, 0.5);
+}
+
+.empty-accounts-state-icon {
+  font-size: 60px;
+  color: #a0a0b0;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.empty-accounts-state-title {
+  color: #a0a0b0;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.empty-accounts-state-text {
+  color: #a0a0b0;
+  margin-top: 10px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* VIP Account Info New Styles - Font size 15-20px */
+.vip-account-info-new {
+  margin-bottom: 12px;
+}
+
+.vip-account-name-new {
+  color: #8b5cf6;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  font-family: "Orbitron", sans-serif;
+  line-height: 1.3;
+}
+
+.vip-account-rank-new {
+  color: #666666;
+  font-size: 15px;
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+.vip-account-details-new {
+  color: #666666;
+  font-size: 15px;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.rank-value-new {
+  color: #3b82f6;
+  font-weight: bold;
+}
+
+/* VIP Pricing New Styles */
+.vip-pricing-new {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.vip-original-price-new {
+  color: #999999;
+  font-size: 16px;
+  text-decoration: line-through;
+}
+
+.vip-discount-price-new {
+  color: #ef4444;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: "Orbitron", sans-serif;
+}
+
+/* VIP Action Buttons */
+.vip-action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.btn-vip-details-new {
+  flex: 1;
+  padding: 10px 15px;
+  background: #1a1a2e;
+  border: 2px solid #8b5cf6;
+  border-radius: 8px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.btn-vip-details-new:hover {
+  background: #8b5cf6;
+  transform: scale(1.02);
+}
+
+.btn-vip-add-cart {
+  flex: 1;
+  padding: 10px 15px;
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-vip-add-cart:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+}
+
+.btn-vip-add-cart i {
+  font-size: 14px;
+}
+
+/* Reduce overall sizes */
+.vip-account-card-new {
+  width: 100%;
+  max-width: 100%;
+  min-height: 750px;
+  padding: 15px;
+}
+
+.vip-account-image-wrapper {
+  height: 250px;
+  margin-bottom: 15px;
+}
+
+.vip-stats-box {
+  padding: 12px;
+  margin-bottom: 12px;
+  gap: 6px;
+}
+
+.vip-stat-row {
+  font-size: 14px;
+}
+
+.vip-accounts-title-banner {
+  font-size: 20px;
+}
+
+.vip-accounts-subtitle-banner {
+  font-size: 13px;
+}
+
+.vip-accounts-header-banner {
+  padding: 15px 20px;
+  margin-bottom: 20px;
+}
+
+.vip-discount-badge-new {
+  padding: 4px 12px;
+  font-size: 11px;
+  top: 12px;
+  left: 12px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1400px) {
+  .accounts-grid-new,
+  .vip-accounts-grid {
+    max-width: 1200px;
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .accounts-grid-new,
+  .vip-accounts-grid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 991px) {
+  .accounts-grid-new,
+  .vip-accounts-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 18px;
+    padding: 10px 15px;
+  }
+  
+  .vip-account-card-new,
+  .account-card-new {
+    min-height: 700px;
+  }
+}
+
+@media (max-width: 768px) {
+  .accounts-grid-new,
+  .vip-accounts-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 10px 15px;
+  }
+  
+  .search-bar {
+    flex-direction: column;
+  }
+  
+  .search-input,
+  .filter-input {
+    width: 100%;
+  }
+  
+  .vip-account-card-new,
+  .account-card-new {
+    width: 100%;
+    max-width: 100%;
+    min-height: auto;
+    height: auto;
+  }
+  
+  .vip-action-buttons {
+    flex-direction: column;
+  }
+  
+  .btn-vip-details-new,
+  .btn-vip-add-cart {
+    width: 100%;
+  }
+  
+  .vip-account-image-wrapper {
+    height: 200px;
+  }
+}
+

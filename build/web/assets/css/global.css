@@ -1,0 +1,329 @@
+/* ================================================= */
+/* GLOBAL STYLES - CHUẨN HÓA LAYOUT & SPACING */
+/* ================================================= */
+
+/* ==================== CONTAINER SYSTEM ==================== */
+
+/* Main Content Container - Chuẩn hóa padding */
+.content-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 20px 200px;
+  box-sizing: border-box;
+}
+
+/* Responsive Container Padding */
+@media (max-width: 1400px) {
+  .content-container {
+    padding: 20px 100px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .content-container {
+    padding: 20px 50px;
+  }
+}
+
+@media (max-width: 991px) {
+  .content-container {
+    padding: 20px 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .content-container {
+    padding: 20px;
+  }
+}
+
+/* ==================== SPACING SYSTEM ==================== */
+
+:root {
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  
+  /* Content Padding */
+  --content-padding-desktop: 200px;
+  --content-padding-large: 100px;
+  --content-padding-medium: 50px;
+  --content-padding-small: 20px;
+}
+
+/* ==================== TYPOGRAPHY SYSTEM ==================== */
+
+/* Font Sizes - Chuẩn hóa */
+:root {
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 28px;
+  --font-size-4xl: 32px;
+}
+
+/* Button Font Sizes */
+.btn-xs { font-size: var(--font-size-xs); }
+.btn-sm { font-size: var(--font-size-sm); }
+.btn-base { font-size: var(--font-size-base); }
+.btn-md { font-size: var(--font-size-md); }
+.btn-lg { font-size: var(--font-size-lg); }
+
+/* ==================== BUTTON SYSTEM ==================== */
+
+/* Base Button Styles */
+.btn-base {
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: var(--font-size-base);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  border: none;
+}
+
+/* Button Variants */
+.btn-primary {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+}
+
+.btn-secondary {
+  background: #1a1a2e;
+  border: 2px solid #8b5cf6;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #8b5cf6;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #8b5cf6;
+  color: #8b5cf6;
+}
+
+.btn-outline:hover {
+  background: #8b5cf6;
+  color: white;
+}
+
+/* ==================== FORM SYSTEM ==================== */
+
+/* Form Input Base */
+.form-input {
+  width: 100%;
+  padding: 12px 15px;
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-neon);
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--neon-purple);
+  box-shadow: 0 0 15px rgba(139, 92, 246, 0.3);
+}
+
+.form-input::placeholder {
+  color: #a0a0b0;
+  opacity: 0.6;
+}
+
+.form-label {
+  display: block;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  font-weight: 500;
+  font-size: var(--font-size-base);
+}
+
+/* ==================== CARD SYSTEM ==================== */
+
+/* Base Card */
+.card-base {
+  background: #ffffff;
+  border: 2px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card-base:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Product Card - Chuẩn hóa kích thước */
+.product-card {
+  width: 350px;
+  max-width: 350px;
+  min-height: 850px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .product-card {
+    width: 100%;
+    max-width: 100%;
+    min-height: auto;
+  }
+}
+
+/* ==================== GRID SYSTEM ==================== */
+
+/* Product Grid - 4 columns */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 10px var(--content-padding-desktop);
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1400px) {
+  .products-grid {
+    padding: 10px var(--content-padding-large);
+  }
+}
+
+@media (max-width: 1200px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 10px var(--content-padding-medium);
+  }
+}
+
+@media (max-width: 991px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 10px var(--content-padding-small);
+  }
+}
+
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+    padding: 10px;
+  }
+}
+
+/* ==================== UTILITY CLASSES ==================== */
+
+/* Spacing Utilities */
+.mt-xs { margin-top: var(--spacing-xs); }
+.mt-sm { margin-top: var(--spacing-sm); }
+.mt-md { margin-top: var(--spacing-md); }
+.mt-lg { margin-top: var(--spacing-lg); }
+.mt-xl { margin-top: var(--spacing-xl); }
+
+.mb-xs { margin-bottom: var(--spacing-xs); }
+.mb-sm { margin-bottom: var(--spacing-sm); }
+.mb-md { margin-bottom: var(--spacing-md); }
+.mb-lg { margin-bottom: var(--spacing-lg); }
+.mb-xl { margin-bottom: var(--spacing-xl); }
+
+.p-xs { padding: var(--spacing-xs); }
+.p-sm { padding: var(--spacing-sm); }
+.p-md { padding: var(--spacing-md); }
+.p-lg { padding: var(--spacing-lg); }
+.p-xl { padding: var(--spacing-xl); }
+
+/* Text Utilities */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.text-xs { font-size: var(--font-size-xs); }
+.text-sm { font-size: var(--font-size-sm); }
+.text-base { font-size: var(--font-size-base); }
+.text-md { font-size: var(--font-size-md); }
+.text-lg { font-size: var(--font-size-lg); }
+
+/* Display Utilities */
+.d-flex { display: flex; }
+.d-grid { display: grid; }
+.d-block { display: block; }
+.d-inline-block { display: inline-block; }
+.d-none { display: none; }
+
+/* ==================== RESPONSIVE BREAKPOINTS ==================== */
+
+/* Standard Breakpoints - Sử dụng cho tất cả responsive */
+/* 
+  Mobile: < 576px
+  Tablet: 576px - 991px
+  Desktop: 992px - 1199px
+  Large Desktop: 1200px - 1399px
+  XL Desktop: >= 1400px
+*/
+
+/* ==================== LOADING STATES ==================== */
+
+.loading-skeleton {
+  background: linear-gradient(90deg, #1a1a2e 25%, #16213e 50%, #1a1a2e 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: 8px;
+}
+
+@keyframes loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ==================== ACCESSIBILITY ==================== */
+
+/* Focus States */
+*:focus-visible {
+  outline: 2px solid var(--neon-purple);
+  outline-offset: 2px;
+}
+
+/* Screen Reader Only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+
+
+
+
+
+
+
+

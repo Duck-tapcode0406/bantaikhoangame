@@ -1,0 +1,46 @@
+/* ================================================= */
+/* CSS VARIABLES - GLOBAL THEME */
+/* ================================================= */
+
+:root {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #1a1a2e;
+  --bg-card: #16213e;
+  --neon-purple: #8b5cf6;
+  --neon-blue: #3b82f6;
+  --neon-cyan: #06b6d4;
+  --neon-pink: #ec4899;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0b0;
+  --border-neon: rgba(139, 92, 246, 0.5);
+  --shadow-neon: 0 0 20px rgba(139, 92, 246, 0.3);
+  --shadow-neon-strong: 0 0 30px rgba(139, 92, 246, 0.6);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", "Orbitron", sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

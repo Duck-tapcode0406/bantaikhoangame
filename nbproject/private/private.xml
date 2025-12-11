@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/index.html</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/inc/header-top.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/assets/css/header-top.css</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/inc/navbar-main.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/inc/info-banners.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/inc/promo-banners.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/views/category.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/views/home.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/views/account-detail.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/src/java/controller/ChiTietDonHangServlet.java</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/src/java/controller/TrangChuServlet.java</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/assets/css/body.css</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/views/login.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/views/purchase.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/views/order-history.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/inc/header.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/inc/body.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/src/java/controller/VNPayPaymentServlet.java</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/src/java/controller/CartServlet.java</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/src/java/controller/CheckoutServlet.java</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/views/cart.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/views/checkout.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/web/views/admin/account-form.jsp</file>
+            <file>file:/D:/NetBeansProjects/Project/BanTaiKhoan/src/java/data/impl/AccountImpl.java</file>
+        </group>
+    </open-files>
+</project-private>

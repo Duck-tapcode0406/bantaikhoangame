@@ -1,0 +1,117 @@
+/* ================================================= */
+/* PROMO BANNERS STYLES */
+/* ================================================= */
+
+.promo-banner {
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.promo-banner::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.promo-banner:hover::after {
+  left: 100%;
+}
+
+.promo-banner:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.promo-banner-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+  display: block;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.promo-banner-title {
+  margin: 15px 0;
+  font-weight: bold;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.promo-banner-description {
+  margin: 10px 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.btn-promo {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid white;
+  border-radius: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.btn-promo:hover {
+  background: rgba(255, 255, 255, 0.4);
+  transform: scale(1.05);
+  color: white;
+}
+
+/* Specific backgrounds for promo banners */
+.promo-banner.bg-blue-gradient {
+  background: linear-gradient(135deg, #3b82f6, #1e40af);
+}
+
+.promo-banner.bg-cyan-gradient {
+  background: linear-gradient(135deg, #06b6d4, #0891b2);
+}
+
+.promo-banner.bg-red-gradient {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
